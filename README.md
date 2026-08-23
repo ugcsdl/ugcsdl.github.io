@@ -12,7 +12,7 @@ Public course website and teaching materials for the 16-week Deep Learning cours
 - 16 Lecture Decks in PDF format (`slides/`)
 - 16 Interactive Google Colab Notebooks (`notebooks/`)
 - Complete Lab Manual (`docs/Deep_Learning_Lab_Manual.pdf`)
-- 5 Reference Textbooks (`books/`)
+- Five reference textbooks linked to their publisher/author pages (see the Reference Books section on the site — PDFs are not redistributed here)
 
 ## Instructors
 
