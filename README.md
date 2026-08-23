@@ -4,7 +4,7 @@ Public course website and teaching materials for the 16-week Deep Learning cours
 
 ## Live Site
 
-<https://ugcsdl.github.io/>
+<https://hafeezug.github.io/ug-cs-deep-learning-course/>
 
 ## Included Materials
 
